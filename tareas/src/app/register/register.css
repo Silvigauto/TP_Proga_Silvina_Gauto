@@ -1,0 +1,64 @@
+:host {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.register-container {
+    margin-top: 100px;
+    width: 100%;
+    max-width: 350px;
+    padding: 30px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+
+h2 {
+margin-bottom: 20px;
+}
+
+.input-group {
+margin-bottom: 15px;
+}
+
+input {
+width: 100%;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 6px;
+font-size: 14px;
+}
+
+input:focus {
+outline: none;
+border-color: #007bff;
+}
+
+button {
+width: 100%;
+padding: 10px;
+background: #28a745; /* verde para diferenciar del login */
+color: #fff;
+border: none;
+border-radius: 6px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+button:hover {
+background: #1e7e34;
+}
+
+.extra {
+margin-top: 15px;
+font-size: 14px;
+}
+
+.extra a {
+color: #007bff;
+text-decoration: none;
+}
